@@ -1,8 +1,8 @@
 {
  "id": "song_my4s4db8dvwy1q",
  "title": "Biquíni Cavadão - Janaína (Letra) mixed",
- "artist": "",
- "key": "",
+ "artist": "Biquini Cavadão",
+ "key": "A",
  "bpm": 0,
  "beats": 4,
  "tracks": [
@@ -49,14 +49,807 @@
  "capo": 0,
  "accPref": "auto",
  "chartShift": 0,
- "view": "chords",
+ "view": "both",
  "lyricOffset": 0,
  "lyrics": null,
- "chart": null,
+ "chart": {
+  "raw": "{title: Janaína}\n{artist: Biquini Cavadão}\n{key: A}\n\n[Intro]\n        A  A7M  Bm7  Dm6\n        A  A7M  Bm7  Dm6\n\n[Primeira Parte]\n\n A\nJanaina acorda todo dia às quatro e meia\n   A7M\nE já na hora de ir pra cama, Janaina pensa\n  Bm7\nQue o dia não passou\n  Dm6\nQue nada aconteceu\n\n A\nJanaina é passageira\n                       A7M\nPassa as horas do seu dia em trens lotados\n                         Bm7\nFilas de supermercados, bancos e repartições\n  Dm6\nQue repartem sua vida\n\n[Segunda Parte]\n         F#m7\nMas ela diz\n\nQue apesar de tudo ela tem sonhos\n     Bm7\nEla diz\n                          D7M\nQue um dia a gente há de ser feliz\n     F#m7\nEla diz\n\nQue apesar de tudo ela tem sonhos\n     Bm7\nEla diz\n                         D7M\nQue um dia a gente há de ser feliz\n\nSe Deus quiser\n\n[Solo]\n       A  A7M  Bm7  Dm6\n\n[Primeira Parte]\n\n A\nJanaina é beleza de gestos, abraços\n A7M\nMãos, dedos, anéis e labios\n Bm7\nDentes e sorriso solto\n  Dm6\nQue escapam do seu rosto\n A\nJanaina é só lembrança de amores guardados\n A7M\nHoje é apenas mais uma pessoa\n                   Bm7\nQue tem medo do futuro que aconteceu?\n   Dm6\nSe alimenta do passado\n\n[Segunda Parte]\n\n         F#m7\nMas ela diz\n\nQue apesar de tudo ela tem sonhos\n     Bm7\nEla diz\n                          D7M\nQue um dia a gente há de ser feliz\n F#m7\nDiz\n\nQue apesar de tudo ela tem sonhos\n     Bm7\nEla diz\n                          D7M\nQue um dia a gente há de ser feliz\n\n[Ponte]\n\n            F#m7  D#m7(5-)\nSe Deus quiser\n            F#m7  D#m7(5-)  D7M\nSe Deus quiser\n\n       D#m7(5-)\nJá não imagina\n        D7M\nQuantos anos tem\n      C#m7\nJá na iminência\n           C°\nDe outro aniversário\n D7M\nJanaina acorda todo dia às quatro e meia\n C#m7\nJá na hora de ir pra cama, Janaina pensa\n  Bm7\nQue o dia não passou\n  Dm6\nQue nada aconteceu\n\n[Solo]\n       A  A7M  Bm7  Dm6\n\n[Segunda Parte]\n\n         F#m7\nMas ela diz\n\nQue apesar de tudo ela tem sonhos\n     Bm7\nEla diz\n                          D7M\nQue um dia a gente há de ser feliz\n F#m7\nDiz\n\nQue apesar de tudo ela tem sonhos\n     Bm7\nEla diz\n                          D7M\nQue um dia a gente há de ser feliz\n            F#m7  D#m7(5-)  Bm7  D7M\nSe Deus quiser\n\n[Final]\n        F#m7  D#m7(-5)  Bm7  D7M  A",
+  "rows": [
+   {
+    "type": "section",
+    "name": "Intro"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "A"
+     },
+     {
+      "pos": 11,
+      "c": "A7M"
+     },
+     {
+      "pos": 16,
+      "c": "Bm7"
+     },
+     {
+      "pos": 21,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "A"
+     },
+     {
+      "pos": 11,
+      "c": "A7M"
+     },
+     {
+      "pos": 16,
+      "c": "Bm7"
+     },
+     {
+      "pos": 21,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Primeira Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "A"
+     }
+    ],
+    "lyric": "Janaina acorda todo dia às quatro e meia",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 3,
+      "c": "A7M"
+     }
+    ],
+    "lyric": "E já na hora de ir pra cama, Janaina pensa",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Que o dia não passou",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "Que nada aconteceu",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "A"
+     }
+    ],
+    "lyric": "Janaina é passageira",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 23,
+      "c": "A7M"
+     }
+    ],
+    "lyric": "Passa as horas do seu dia em trens lotados",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 25,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Filas de supermercados, bancos e repartições",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "Que repartem sua vida",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Segunda Parte"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 9,
+      "c": "F#m7"
+     }
+    ],
+    "lyric": "Mas ela diz",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [],
+    "lyric": "Que apesar de tudo ela tem sonhos",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Ela diz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 26,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Que um dia a gente há de ser feliz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "F#m7"
+     }
+    ],
+    "lyric": "Ela diz",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [],
+    "lyric": "Que apesar de tudo ela tem sonhos",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Ela diz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 25,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Que um dia a gente há de ser feliz",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [],
+    "lyric": "Se Deus quiser",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Solo"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 7,
+      "c": "A"
+     },
+     {
+      "pos": 10,
+      "c": "A7M"
+     },
+     {
+      "pos": 15,
+      "c": "Bm7"
+     },
+     {
+      "pos": 20,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Primeira Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "A"
+     }
+    ],
+    "lyric": "Janaina é beleza de gestos, abraços",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "A7M"
+     }
+    ],
+    "lyric": "Mãos, dedos, anéis e labios",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Dentes e sorriso solto",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "Que escapam do seu rosto",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "A"
+     }
+    ],
+    "lyric": "Janaina é só lembrança de amores guardados",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "A7M"
+     }
+    ],
+    "lyric": "Hoje é apenas mais uma pessoa",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 19,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Que tem medo do futuro que aconteceu?",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 3,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "Se alimenta do passado",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Segunda Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 9,
+      "c": "F#m7"
+     }
+    ],
+    "lyric": "Mas ela diz",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [],
+    "lyric": "Que apesar de tudo ela tem sonhos",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Ela diz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 26,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Que um dia a gente há de ser feliz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F#m7"
+     }
+    ],
+    "lyric": "Diz",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [],
+    "lyric": "Que apesar de tudo ela tem sonhos",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Ela diz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 26,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Que um dia a gente há de ser feliz",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Ponte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 12,
+      "c": "F#m7"
+     },
+     {
+      "pos": 18,
+      "c": "D#m7(5-)"
+     }
+    ],
+    "lyric": "Se Deus quiser",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 12,
+      "c": "F#m7"
+     },
+     {
+      "pos": 18,
+      "c": "D#m7(5-)"
+     },
+     {
+      "pos": 28,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Se Deus quiser",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 7,
+      "c": "D#m7(5-)"
+     }
+    ],
+    "lyric": "Já não imagina",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Quantos anos tem",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 6,
+      "c": "C#m7"
+     }
+    ],
+    "lyric": "Já na iminência",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 11,
+      "c": "C°"
+     }
+    ],
+    "lyric": "De outro aniversário",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Janaina acorda todo dia às quatro e meia",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "C#m7"
+     }
+    ],
+    "lyric": "Já na hora de ir pra cama, Janaina pensa",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Que o dia não passou",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "Que nada aconteceu",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Solo"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 7,
+      "c": "A"
+     },
+     {
+      "pos": 10,
+      "c": "A7M"
+     },
+     {
+      "pos": 15,
+      "c": "Bm7"
+     },
+     {
+      "pos": 20,
+      "c": "Dm6"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Segunda Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 9,
+      "c": "F#m7"
+     }
+    ],
+    "lyric": "Mas ela diz",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [],
+    "lyric": "Que apesar de tudo ela tem sonhos",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Ela diz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 26,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Que um dia a gente há de ser feliz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F#m7"
+     }
+    ],
+    "lyric": "Diz",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [],
+    "lyric": "Que apesar de tudo ela tem sonhos",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "Bm7"
+     }
+    ],
+    "lyric": "Ela diz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 26,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Que um dia a gente há de ser feliz",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 12,
+      "c": "F#m7"
+     },
+     {
+      "pos": 18,
+      "c": "D#m7(5-)"
+     },
+     {
+      "pos": 28,
+      "c": "Bm7"
+     },
+     {
+      "pos": 33,
+      "c": "D7M"
+     }
+    ],
+    "lyric": "Se Deus quiser",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Final"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "F#m7"
+     },
+     {
+      "pos": 14,
+      "c": "D#m7(-5)"
+     },
+     {
+      "pos": 24,
+      "c": "Bm7"
+     },
+     {
+      "pos": 29,
+      "c": "D7M"
+     },
+     {
+      "pos": 34,
+      "c": "A"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   }
+  ]
+ },
  "sections": [],
  "mixes": [],
  "createdAt": 1798311307364,
- "updatedAt": 1798312588488,
+ "updatedAt": 1798312624324,
  "cloudFiles": [
   {
    "id": "file_my4s4db8kecxc1",
