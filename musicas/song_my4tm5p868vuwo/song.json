@@ -49,7 +49,7 @@
  "capo": 0,
  "accPref": "auto",
  "chartShift": 1,
- "view": "chords",
+ "view": "both",
  "lyricOffset": 0,
  "lyrics": null,
  "chart": {
@@ -1201,7 +1201,7 @@
  "sections": [],
  "mixes": [],
  "createdAt": 1798313816925,
- "updatedAt": 1798314419070,
+ "updatedAt": 1798314580922,
  "cloudFiles": [
   {
    "id": "file_my4tm5p9tdejor",
