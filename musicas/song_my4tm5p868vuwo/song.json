@@ -13,7 +13,7 @@
    "gain": 1,
    "pan": 1,
    "mute": false,
-   "solo": true,
+   "solo": false,
    "mono": false,
    "color": "#8ecae6",
    "error": null,
@@ -44,11 +44,11 @@
   "pan": -1
  },
  "countInBars": 1,
- "pitch": 0,
+ "pitch": -1,
  "tempo": 1,
  "capo": 0,
  "accPref": "auto",
- "chartShift": 0,
+ "chartShift": 1,
  "view": "both",
  "lyricOffset": 0,
  "lyrics": null,
@@ -1201,7 +1201,7 @@
  "sections": [],
  "mixes": [],
  "createdAt": 1798313816925,
- "updatedAt": 1798313887396,
+ "updatedAt": 1798313923050,
  "cloudFiles": [
   {
    "id": "file_my4tm5p9tdejor",
