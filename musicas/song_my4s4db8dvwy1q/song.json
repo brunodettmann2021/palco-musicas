@@ -15,7 +15,9 @@
    "mute": false,
    "solo": false,
    "mono": false,
-   "color": "#8ecae6"
+   "color": "#8ecae6",
+   "error": null,
+   "stereo": true
   },
   {
    "id": "trk_my4s4dk1y6hjkf",
@@ -26,7 +28,9 @@
    "mute": false,
    "solo": false,
    "mono": false,
-   "color": "#8ecae6"
+   "color": "#8ecae6",
+   "error": null,
+   "stereo": true
   }
  ],
  "master": {
@@ -45,14 +49,14 @@
  "capo": 0,
  "accPref": "auto",
  "chartShift": 0,
- "view": "both",
+ "view": "chords",
  "lyricOffset": 0,
  "lyrics": null,
  "chart": null,
  "sections": [],
  "mixes": [],
  "createdAt": 1798311307364,
- "updatedAt": 1798311307682,
+ "updatedAt": 1798312588488,
  "cloudFiles": [
   {
    "id": "file_my4s4db8kecxc1",
