@@ -1,8 +1,8 @@
 {
  "id": "song_my4tm5p868vuwo",
  "title": "Paisagem Da Janela mixed",
- "artist": "",
- "key": "",
+ "artist": "Milton Nascimento",
+ "key": "C",
  "bpm": 0,
  "beats": 4,
  "tracks": [
@@ -15,7 +15,9 @@
    "mute": false,
    "solo": false,
    "mono": false,
-   "color": "#8ecae6"
+   "color": "#8ecae6",
+   "error": null,
+   "stereo": true
   },
   {
    "id": "trk_my4tm5y6sq7i6q",
@@ -26,7 +28,9 @@
    "mute": false,
    "solo": false,
    "mono": false,
-   "color": "#8ecae6"
+   "color": "#8ecae6",
+   "error": null,
+   "stereo": true
   }
  ],
  "master": {
@@ -48,11 +52,1156 @@
  "view": "both",
  "lyricOffset": 0,
  "lyrics": null,
- "chart": null,
+ "chart": {
+  "raw": "{title: Paisagem Na Janela}\n{artist: Milton Nascimento}\n{key: C}\n\n[Intro]\n        C7M(9)  Em7  F7M  Fm7\n        C7M(9)  Em7  F7M  Fm7\n\n[Primeira Parte]\n\n C7M(9)    Em7\nDa janela lateral\n Am7             Em7\nDo quarto de dormir\n\n F7M        G7\nVejo uma igreja\n      Em7     Am7\nUm sinal de glória\n F7M           G7\nVejo um muro branco\n      Em7  Am7\nE um voo  pássaro\n F7M       G7          Em7  F7M\nVejo uma grade, um velho sinal\n\n[Ponte]\n        C/F  G/F  F\n        C/F  G/F  F\n\n[Segunda Parte]\n\n C7M(9)     Em7\nMensageiro natural\n Am7           Em7\nDe coisas naturais\n\n  F7M        G7\nQuando eu falava\n        Em7   Am7\nDessas cores mórbidas\n  F7M        G7\nQuando eu falava\n        Em7    F7M\nDesses homens sórdidos\n  F7M        G7         Em7  F7M\nQuando eu falava desse temporal\n   G7\nVocê não escutou\n\n[Refrão]\n\nC7M(9)            Em7       F7M\n       Você não quis acreditar\n Fm7\nMas isso é tão normal\n\nC7M(9)            Em7       F7M\n       Você não quis acreditar\n  Fm7\nE eu apenas era\n\n[Terceira Parte]\n\n C7M(9)    Em7\nCavaleiro marginal\n Am7            Em7\nLavado em ribeirão\n\n F7M       G7\nCavaleiro negro\n       Em7    Am7\nQue viveu mistérios\n F7M      G7\nCavaleiro e senhor\n    Em7   Am7\nDe casa e árvores\n F7M           G7          Em7  F7M\nSem querer descanso nem domini_cal\n\n[Ponte]\n        C/F  G/F  F\n        C/F  G/F  F\n\n[Quarta Parte]\n\n C7M(9)    Em7\nCavaleiro marginal\n Am7             Em7\nBanhado em ribeirão\n\n F7M        G7\nConheci as torres\n      Em7  Am7\nE os cemi_térios\n F7M        G7\nConheci os homens\n      Em7    Am7\nE os seus velórios\n  F7M          G7        Em7  F7M\nQuando olhava da janela late_ral\n     G7\nDo quarto de dormir\n\n[Refrão]\n\nC7M(9)            Em7       F7M\n       Você não quis acreditar\n Fm7\nMas isso é tão normal\nC7M(9)            Em7       F7M\n       Você não quis acreditar\n Fm7\nMas isso é tão normal\nC7M(9)         Em7        F7M\n       Um cavaleiro marginal\n Fm7\nBanhado em ribeirão\nC7M(9)            Em7       F7M\n       Você não quis acreditar\n  Fm7\nE eu apenas era\n\n[Quinta Parte]\n\n Eb7M(9)   Gm7\nCavaleiro marginal\n Cm7             Gm7  F#m7(5-)\nBanhado em ribeirão\n F7M        G7\nConheci as torres\n      Em7  Am7\nE os cemi_térios\n F7M        G7\nConheci os homens\n      Em7    Am7\nE os seus velórios\n  F7M          G7        Em7  F7M\nQuando olhava da janela late_ral\n     G7\nDo quarto de dormir\n\n[Refrão Final]\n\nC7M(9)            Em7       F7M\n       Você não quis acreditar\n Fm7\nMas isso é tão normal\nC7M(9)            Em7       F7M\n       Você não quis acreditar\n Fm7\nMas isso é tão normal\nC7M(9)         Em7        F7M\n       Um cavaleiro marginal\n Fm7\nBanhado em ribeirão\nC7M(9)            Em7       F7M\n       Você não quis acreditar\n  Fm7           C7M(9)\nE eu apenas era",
+  "rows": [
+   {
+    "type": "section",
+    "name": "Intro"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 16,
+      "c": "Em7"
+     },
+     {
+      "pos": 21,
+      "c": "F7M"
+     },
+     {
+      "pos": 26,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 16,
+      "c": "Em7"
+     },
+     {
+      "pos": 21,
+      "c": "F7M"
+     },
+     {
+      "pos": 26,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Primeira Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 11,
+      "c": "Em7"
+     }
+    ],
+    "lyric": "Da janela lateral",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Am7"
+     },
+     {
+      "pos": 17,
+      "c": "Em7"
+     }
+    ],
+    "lyric": "Do quarto de dormir",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 12,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Vejo uma igreja",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 6,
+      "c": "Em7"
+     },
+     {
+      "pos": 14,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "Um sinal de glória",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 15,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Vejo um muro branco",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 6,
+      "c": "Em7"
+     },
+     {
+      "pos": 11,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "E um voo  pássaro",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 11,
+      "c": "G7"
+     },
+     {
+      "pos": 23,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "Vejo uma grade, um velho sinal",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Ponte"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "C/F"
+     },
+     {
+      "pos": 13,
+      "c": "G/F"
+     },
+     {
+      "pos": 18,
+      "c": "F"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "C/F"
+     },
+     {
+      "pos": 13,
+      "c": "G/F"
+     },
+     {
+      "pos": 18,
+      "c": "F"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Segunda Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 12,
+      "c": "Em7"
+     }
+    ],
+    "lyric": "Mensageiro natural",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Am7"
+     },
+     {
+      "pos": 15,
+      "c": "Em7"
+     }
+    ],
+    "lyric": "De coisas naturais",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "F7M"
+     },
+     {
+      "pos": 13,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Quando eu falava",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "Em7"
+     },
+     {
+      "pos": 14,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "Dessas cores mórbidas",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "F7M"
+     },
+     {
+      "pos": 13,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Quando eu falava",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "Em7"
+     },
+     {
+      "pos": 15,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "Desses homens sórdidos",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "F7M"
+     },
+     {
+      "pos": 13,
+      "c": "G7"
+     },
+     {
+      "pos": 24,
+      "c": "Em7"
+     },
+     {
+      "pos": 29,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "Quando eu falava desse temporal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 3,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Você não escutou",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Refrão"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 18,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Você não quis acreditar",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "Mas isso é tão normal",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 18,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Você não quis acreditar",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "E eu apenas era",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Terceira Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 11,
+      "c": "Em7"
+     }
+    ],
+    "lyric": "Cavaleiro marginal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Am7"
+     },
+     {
+      "pos": 16,
+      "c": "Em7"
+     }
+    ],
+    "lyric": "Lavado em ribeirão",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 11,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Cavaleiro negro",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 7,
+      "c": "Em7"
+     },
+     {
+      "pos": 14,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "Que viveu mistérios",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 10,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Cavaleiro e senhor",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 4,
+      "c": "Em7"
+     },
+     {
+      "pos": 10,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "De casa e árvores",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 15,
+      "c": "G7"
+     },
+     {
+      "pos": 27,
+      "c": "Em7"
+     },
+     {
+      "pos": 32,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "Sem querer descanso nem domini_cal",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Ponte"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "C/F"
+     },
+     {
+      "pos": 13,
+      "c": "G/F"
+     },
+     {
+      "pos": 18,
+      "c": "F"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 8,
+      "c": "C/F"
+     },
+     {
+      "pos": 13,
+      "c": "G/F"
+     },
+     {
+      "pos": 18,
+      "c": "F"
+     }
+    ],
+    "lyric": "",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Quarta Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 11,
+      "c": "Em7"
+     }
+    ],
+    "lyric": "Cavaleiro marginal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Am7"
+     },
+     {
+      "pos": 17,
+      "c": "Em7"
+     }
+    ],
+    "lyric": "Banhado em ribeirão",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 12,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Conheci as torres",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 6,
+      "c": "Em7"
+     },
+     {
+      "pos": 11,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "E os cemi_térios",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 12,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Conheci os homens",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 6,
+      "c": "Em7"
+     },
+     {
+      "pos": 13,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "E os seus velórios",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "F7M"
+     },
+     {
+      "pos": 15,
+      "c": "G7"
+     },
+     {
+      "pos": 25,
+      "c": "Em7"
+     },
+     {
+      "pos": 30,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "Quando olhava da janela late_ral",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Do quarto de dormir",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Refrão"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 18,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Você não quis acreditar",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "Mas isso é tão normal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 18,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Você não quis acreditar",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "Mas isso é tão normal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 15,
+      "c": "Em7"
+     },
+     {
+      "pos": 26,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Um cavaleiro marginal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "Banhado em ribeirão",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 18,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Você não quis acreditar",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "E eu apenas era",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Quinta Parte"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Eb7M(9)"
+     },
+     {
+      "pos": 11,
+      "c": "Gm7"
+     }
+    ],
+    "lyric": "Cavaleiro marginal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Cm7"
+     },
+     {
+      "pos": 17,
+      "c": "Gm7"
+     },
+     {
+      "pos": 22,
+      "c": "F#m7(5-)"
+     }
+    ],
+    "lyric": "Banhado em ribeirão",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 12,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Conheci as torres",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 6,
+      "c": "Em7"
+     },
+     {
+      "pos": 11,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "E os cemi_térios",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "F7M"
+     },
+     {
+      "pos": 12,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Conheci os homens",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 6,
+      "c": "Em7"
+     },
+     {
+      "pos": 13,
+      "c": "Am7"
+     }
+    ],
+    "lyric": "E os seus velórios",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "F7M"
+     },
+     {
+      "pos": 15,
+      "c": "G7"
+     },
+     {
+      "pos": 25,
+      "c": "Em7"
+     },
+     {
+      "pos": 30,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "Quando olhava da janela late_ral",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 5,
+      "c": "G7"
+     }
+    ],
+    "lyric": "Do quarto de dormir",
+    "t": null
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "section",
+    "name": "Refrão Final"
+   },
+   {
+    "type": "blank"
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 18,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Você não quis acreditar",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "Mas isso é tão normal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 18,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Você não quis acreditar",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "Mas isso é tão normal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 15,
+      "c": "Em7"
+     },
+     {
+      "pos": 26,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Um cavaleiro marginal",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 1,
+      "c": "Fm7"
+     }
+    ],
+    "lyric": "Banhado em ribeirão",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 0,
+      "c": "C7M(9)"
+     },
+     {
+      "pos": 18,
+      "c": "Em7"
+     },
+     {
+      "pos": 28,
+      "c": "F7M"
+     }
+    ],
+    "lyric": "       Você não quis acreditar",
+    "t": null
+   },
+   {
+    "type": "line",
+    "chords": [
+     {
+      "pos": 2,
+      "c": "Fm7"
+     },
+     {
+      "pos": 16,
+      "c": "C7M(9)"
+     }
+    ],
+    "lyric": "E eu apenas era",
+    "t": null
+   }
+  ]
+ },
  "sections": [],
  "mixes": [],
  "createdAt": 1798313816925,
- "updatedAt": 1798313817249,
+ "updatedAt": 1798313845689,
  "cloudFiles": [
   {
    "id": "file_my4tm5p9tdejor",
