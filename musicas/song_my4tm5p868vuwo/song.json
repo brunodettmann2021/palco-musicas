@@ -11,9 +11,9 @@
    "name": "Mixed (2)",
    "fileId": "file_my4tm5p9tdejor",
    "gain": 1,
-   "pan": 0,
+   "pan": 1,
    "mute": false,
-   "solo": false,
+   "solo": true,
    "mono": false,
    "color": "#8ecae6",
    "error": null,
@@ -23,8 +23,8 @@
    "id": "trk_my4tm5y6sq7i6q",
    "name": "Mixed",
    "fileId": "file_my4tm5udrc96eb",
-   "gain": 1,
-   "pan": 0,
+   "gain": 1.5,
+   "pan": -1,
    "mute": false,
    "solo": false,
    "mono": false,
@@ -40,7 +40,7 @@
  "metro": {
   "enabled": false,
   "offset": 0,
-  "gain": 0.8,
+  "gain": 1.5,
   "pan": -1
  },
  "countInBars": 1,
@@ -1201,7 +1201,7 @@
  "sections": [],
  "mixes": [],
  "createdAt": 1798313816925,
- "updatedAt": 1798313845689,
+ "updatedAt": 1798313887396,
  "cloudFiles": [
   {
    "id": "file_my4tm5p9tdejor",
