@@ -1,0 +1,72 @@
+{
+ "id": "song_my4tm5p868vuwo",
+ "title": "Paisagem Da Janela mixed",
+ "artist": "",
+ "key": "",
+ "bpm": 0,
+ "beats": 4,
+ "tracks": [
+  {
+   "id": "trk_my4tm5ucbozdsp",
+   "name": "Mixed (2)",
+   "fileId": "file_my4tm5p9tdejor",
+   "gain": 1,
+   "pan": 0,
+   "mute": false,
+   "solo": false,
+   "mono": false,
+   "color": "#8ecae6"
+  },
+  {
+   "id": "trk_my4tm5y6sq7i6q",
+   "name": "Mixed",
+   "fileId": "file_my4tm5udrc96eb",
+   "gain": 1,
+   "pan": 0,
+   "mute": false,
+   "solo": false,
+   "mono": false,
+   "color": "#8ecae6"
+  }
+ ],
+ "master": {
+  "gain": 1,
+  "mono": false
+ },
+ "metro": {
+  "enabled": false,
+  "offset": 0,
+  "gain": 0.8,
+  "pan": -1
+ },
+ "countInBars": 1,
+ "pitch": 0,
+ "tempo": 1,
+ "capo": 0,
+ "accPref": "auto",
+ "chartShift": 0,
+ "view": "both",
+ "lyricOffset": 0,
+ "lyrics": null,
+ "chart": null,
+ "sections": [],
+ "mixes": [],
+ "createdAt": 1798313816925,
+ "updatedAt": 1798313817249,
+ "cloudFiles": [
+  {
+   "id": "file_my4tm5p9tdejor",
+   "name": "Paisagem Da Janela_mixed (2).m4a",
+   "type": "audio/x-m4a",
+   "size": 3842395,
+   "path": "musicas/song_my4tm5p868vuwo/file_my4tm5p9tdejor.m4a"
+  },
+  {
+   "id": "file_my4tm5udrc96eb",
+   "name": "Paisagem Da Janela_mixed.m4a",
+   "type": "audio/x-m4a",
+   "size": 3966428,
+   "path": "musicas/song_my4tm5p868vuwo/file_my4tm5udrc96eb.m4a"
+  }
+ ]
+}
