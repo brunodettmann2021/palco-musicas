@@ -11,7 +11,7 @@
    "name": "Mixed (2)",
    "fileId": "file_my4s4db8kecxc1",
    "gain": 1,
-   "pan": 0,
+   "pan": 1,
    "mute": false,
    "solo": false,
    "mono": false,
@@ -24,7 +24,7 @@
    "name": "Mixed",
    "fileId": "file_my4s4dgbkkjrrp",
    "gain": 1,
-   "pan": 0,
+   "pan": -1,
    "mute": false,
    "solo": false,
    "mono": false,
@@ -849,7 +849,7 @@
  "sections": [],
  "mixes": [],
  "createdAt": 1798311307364,
- "updatedAt": 1798312758605,
+ "updatedAt": 1798312883787,
  "cloudFiles": [
   {
    "id": "file_my4s4db8kecxc1",
