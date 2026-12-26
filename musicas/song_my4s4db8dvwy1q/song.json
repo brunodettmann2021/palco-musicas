@@ -1,0 +1,72 @@
+{
+ "id": "song_my4s4db8dvwy1q",
+ "title": "Biquíni Cavadão - Janaína (Letra) mixed",
+ "artist": "",
+ "key": "",
+ "bpm": 0,
+ "beats": 4,
+ "tracks": [
+  {
+   "id": "trk_my4s4dgbnara0k",
+   "name": "Mixed (2)",
+   "fileId": "file_my4s4db8kecxc1",
+   "gain": 1,
+   "pan": 0,
+   "mute": false,
+   "solo": false,
+   "mono": false,
+   "color": "#8ecae6"
+  },
+  {
+   "id": "trk_my4s4dk1y6hjkf",
+   "name": "Mixed",
+   "fileId": "file_my4s4dgbkkjrrp",
+   "gain": 1,
+   "pan": 0,
+   "mute": false,
+   "solo": false,
+   "mono": false,
+   "color": "#8ecae6"
+  }
+ ],
+ "master": {
+  "gain": 1,
+  "mono": false
+ },
+ "metro": {
+  "enabled": false,
+  "offset": 0,
+  "gain": 0.8,
+  "pan": -1
+ },
+ "countInBars": 1,
+ "pitch": 0,
+ "tempo": 1,
+ "capo": 0,
+ "accPref": "auto",
+ "chartShift": 0,
+ "view": "both",
+ "lyricOffset": 0,
+ "lyrics": null,
+ "chart": null,
+ "sections": [],
+ "mixes": [],
+ "createdAt": 1798311307364,
+ "updatedAt": 1798311307682,
+ "cloudFiles": [
+  {
+   "id": "file_my4s4db8kecxc1",
+   "name": "Biquíni Cavadão - Janaína (Letra)_mixed (2).m4a",
+   "type": "audio/x-m4a",
+   "size": 5633764,
+   "path": "musicas/song_my4s4db8dvwy1q/file_my4s4db8kecxc1.m4a"
+  },
+  {
+   "id": "file_my4s4dgbkkjrrp",
+   "name": "Biquíni Cavadão - Janaína (Letra)_mixed.m4a",
+   "type": "audio/x-m4a",
+   "size": 2748695,
+   "path": "musicas/song_my4s4db8dvwy1q/file_my4s4dgbkkjrrp.m4a"
+  }
+ ]
+}
